@@ -1,2 +1,2 @@
-# ddos
+# cloudflare-ddos
 Kyuto
