@@ -15,6 +15,6 @@
         "gradient-string": "latest"
     },
     "scripts": {
-        "start": "node run.js"
+        "start": "node index.js"
     }
 }
